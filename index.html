@@ -1,0 +1,804 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空mv果冻mv蘑菇视频_轻量视频播放体验_高清影像内容平台</title>
+<meta name="description" content="星空mv果冻mv蘑菇视频是面向影像爱好者的轻量视频内容平台，星空mv果冻mv蘑菇视频以高清画质、流畅播放与清晰分类，为观众带来沉浸式影像体验。">
+<meta name="keywords" content="星空mv,果冻mv,蘑菇视频,高清视频,影像平台">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#3b4fd8;
+  --brand-dark:#27369e;
+  --accent:#00b3a4;
+  --accent-soft:#e3f6f4;
+  --ink:#1e2233;
+  --ink-soft:#4a5169;
+  --line:#e2e5f0;
+  --bg:#f7f8fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(30,34,51,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,248,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;letter-spacing:.5px;color:var(--ink)}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:900;
+}
+.nav-list{display:flex;gap:6px;list-style:none;align-items:center}
+.nav-list a{padding:8px 12px;border-radius:9px;font-size:.94rem;color:var(--ink-soft);font-weight:500;transition:.2s}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--accent-soft);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:42px;height:42px;font-size:1.2rem;cursor:pointer;color:var(--ink);
+}
+@media (max-width:860px){
+  .nav-toggle{display:block}
+  .nav-list{
+    position:absolute;top:66px;left:0;right:0;
+    flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:10px 16px 18px;gap:4px;
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:12px 14px}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#222a63 0%,#3b4fd8 48%,#00a89b 100%);
+  color:#fff;
+  padding:72px 0 84px;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:320px;
+  background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.22),transparent 60%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.7rem);line-height:1.3;font-weight:800;letter-spacing:.5px}
+.hero p.lead{margin-top:18px;font-size:1.02rem;color:rgba(255,255,255,.9);max-width:52ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:6px 14px;border-radius:999px;font-size:.85rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{
+  display:inline-block;padding:12px 24px;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{background:var(--accent-soft);color:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 26px 60px rgba(8,12,40,.45);
+  border:1px solid rgba(255,255,255,.28);
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+@media (max-width:860px){
+  .hero{padding:52px 0 60px}
+  .hero-grid{grid-template-columns:1fr;gap:32px}
+}
+
+/* stats */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding:30px 0}
+.stat b{display:block;font-size:1.7rem;color:var(--brand-dark);font-weight:800;line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+@media (max-width:760px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:22px 14px}}
+
+/* sections */
+section{padding:64px 0}
+.section-head{max-width:760px;margin-bottom:34px}
+.section-head h2{font-size:clamp(1.35rem,3vw,1.9rem);font-weight:800;letter-spacing:.4px}
+.section-head h2 em{font-style:normal;color:var(--brand)}
+.section-head p{margin-top:12px;color:var(--ink-soft);font-size:.98rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:10px;
+}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about-grid figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-grid figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.about-text p{margin-bottom:16px;color:var(--ink-soft)}
+.about-list{list-style:none;display:grid;gap:12px;margin-top:22px}
+.about-list li{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:var(--ink-soft)}
+.about-list li::before{
+  content:"✓";flex:0 0 24px;height:24px;border-radius:50%;
+  background:var(--accent-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-size:.8rem;font-weight:900;margin-top:3px;
+}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr;gap:28px}}
+
+/* features */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:26px 24px;transition:.25s;box-shadow:0 2px 8px rgba(30,34,51,.03);
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d1f0}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--accent-soft),#eef1ff);
+  color:var(--brand-dark);font-size:1.2rem;font-weight:900;margin-bottom:16px;
+}
+.card h3{font-size:1.06rem;font-weight:700;margin-bottom:10px}
+.card p{font-size:.92rem;color:var(--ink-soft)}
+@media (max-width:900px){.feature-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.feature-grid{grid-template-columns:1fr}}
+
+/* works filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:8px 18px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.work-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.work{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:.25s;display:flex;flex-direction:column;
+}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.work .thumb{position:relative;overflow:hidden}
+.work .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover .thumb img{transform:scale(1.06)}
+.work .badge{
+  position:absolute;top:12px;left:12px;background:rgba(30,34,51,.78);color:#fff;
+  font-size:.74rem;padding:4px 10px;border-radius:999px;letter-spacing:.5px;
+}
+.work-body{padding:18px 18px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.work-body h3{font-size:1rem;font-weight:700}
+.work-body p{font-size:.88rem;color:var(--ink-soft);flex:1}
+.work-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#78809b;margin-top:6px}
+.like-btn{
+  border:none;background:var(--accent-soft);color:var(--brand-dark);
+  padding:6px 12px;border-radius:999px;font-size:.8rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.like-btn:hover{background:#cfecea}
+.like-btn.liked{background:var(--brand-dark);color:#fff}
+@media (max-width:900px){.work-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.work-grid{grid-template-columns:1fr}}
+
+/* timeline */
+.timeline{position:relative;padding-left:28px;margin-top:10px}
+.timeline::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand),var(--accent))}
+.tl-item{position:relative;padding:0 0 28px 14px}
+.tl-item::before{
+  content:"";position:absolute;left:-28px;top:8px;width:14px;height:14px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.tl-item time{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:1px}
+.tl-item h3{font-size:1rem;margin:4px 0 6px;font-weight:700}
+.tl-item p{font-size:.9rem;color:var(--ink-soft)}
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:start}
+@media (max-width:860px){.two-col{grid-template-columns:1fr;gap:34px}}
+
+/* faq */
+.faq{display:grid;gap:12px;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:17px 20px;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;font-family:inherit;
+}
+.faq-q .mark{color:var(--brand);font-size:1.15rem;transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px}
+.faq-a p{padding-bottom:18px;font-size:.92rem;color:var(--ink-soft)}
+.faq-item.open .faq-a{max-height:320px}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:0 2px 10px rgba(30,34,51,.03)}
+.comment-head{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.comment-head h3{font-size:1.1rem}
+.comment-item{padding:14px 0;border-top:1px dashed var(--line)}
+.comment-item p{font-size:.92rem;color:var(--ink-soft)}
+.comment-item b{color:var(--brand-dark);font-size:.88rem;margin-right:8px}
+.ghost-btn{
+  background:transparent;border:1px solid var(--line);color:var(--ink-soft);
+  padding:7px 16px;border-radius:9px;cursor:pointer;font-size:.85rem;font-family:inherit;transition:.2s;
+}
+.ghost-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.hidden{display:none}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#27369e,#3b4fd8 55%,#00a89b);
+  color:#fff;border-radius:22px;padding:46px 36px;
+  display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;
+}
+.cta h2{font-size:clamp(1.25rem,2.6vw,1.7rem);font-weight:800}
+.cta p{color:rgba(255,255,255,.86);font-size:.95rem;margin-top:8px;max-width:56ch}
+
+/* footer */
+footer{background:#161a2e;color:#a9b0c9;padding:52px 0 26px;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:14px;letter-spacing:.5px}
+footer ul{list-style:none;display:grid;gap:9px}
+footer a{color:#a9b0c9;font-size:.88rem}
+footer a:hover{color:#fff}
+footer p{font-size:.87rem;line-height:1.9}
+.foot-bottom{border-top:1px solid #2a3049;margin-top:34px;padding-top:20px;display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.8rem;color:#7d84a0}
+@media (max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;gap:26px}}
+@media (max-width:520px){.foot-grid{grid-template-columns:1fr}}
+
+/* misc */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:#1e2233;color:#fff;padding:11px 22px;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#topBtn{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand-dark);color:#fff;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(39,54,158,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#topBtn.show{opacity:1;pointer-events:auto}
+#topBtn:hover{background:var(--brand)}
+.reveal{opacity:0;transform:translateY(18px);transition:.6s}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="星空mv果冻mv蘑菇视频首页">
+      <span class="logo-mark" aria-hidden="true">星</span>
+      <span>星空影像</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navList">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#about">平台介绍</a></li>
+        <li><a href="#features">体验优势</a></li>
+        <li><a href="#works">影像精选</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#comment">观众留言</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">星空mv果冻mv蘑菇视频</h1>
+        <p class="lead">星空mv果冻mv蘑菇视频以清晰的分类、稳定的加载与沉浸式的观看节奏，为影像爱好者提供轻量而顺畅的视频浏览体验。无论是短篇影像、主题剪辑还是生活记录，都能在这里找到属于自己的观看方式。</p>
+        <div class="hero-tags" aria-label="平台特色标签">
+          <span>高清画质</span>
+          <span>流畅播放</span>
+          <span>主题分类</span>
+          <span>轻量加载</span>
+          <span>沉浸观看</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览影像精选</a>
+          <a class="btn btn-ghost" href="#features">了解体验优势</a>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=80" alt="星空mv果冻mv蘑菇视频平台展示的夜间星空影像画面" loading="eager" width="900" height="675">
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="平台数据概览">
+    <div class="container stats-grid">
+      <div class="stat"><b>128+</b><span>精选影像主题</span></div>
+      <div class="stat"><b>99.2%</b><span>播放流畅度</span></div>
+      <div class="stat"><b>36 万</b><span>累计观看人次</span></div>
+      <div class="stat"><b>7×24</b><span>内容更新节奏</span></div>
+    </div>
+  </div>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <span class="eyebrow">About</span>
+          <h2 id="aboutTitle">关于星空mv果冻mv蘑菇视频</h2>
+          <p>星空mv果冻mv蘑菇视频是一个以影像观看为核心的轻量内容平台。我们把注意力放在「看得清、找得到、看得下去」三件事上：清晰稳定的画质输出、结构合理的主题分类、以及不打断观看节奏的界面设计。</p>
+          <p>在星空mv果冻mv蘑菇视频里，影像按照主题、时长与场景被重新组织。喜欢夜空与城市灯光的观众，可以在星空系列中找到安静的长镜头；偏爱轻快节奏的人，则能在果冻系列的短片里获得更直接的观感反馈；而蘑菇视频栏目更侧重生活记录与自然观察，适合在碎片时间里慢慢浏览。</p>
+          <p>我们相信，好的影像体验不需要复杂的操作。页面加载轻、信息层级清楚、点击路径短，是平台长期坚持的方向，也是蘑菇视频分类体系不断优化的出发点。</p>
+          <ul class="about-list">
+            <li>主题化分类，减少无效滑动与重复筛选</li>
+            <li>自适应码率，网络波动时优先保障观看连续性</li>
+            <li>清晰的信息层级，关键内容一眼可见</li>
+            <li>尊重观看节奏，减少干扰式弹层</li>
+          </ul>
+        </div>
+        <figure class="reveal">
+          <img src="https://images.unsplash.com/photo-1444927714506-8492d94b4e3d?auto=format&fit=crop&w=900&q=80" alt="星空mv果冻mv蘑菇视频平台呈现的夜空与银河长镜头画面" loading="lazy" width="900" height="620">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featuresTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Advantages</span>
+        <h2 id="featuresTitle">星空mv果冻mv蘑菇视频的体验优势</h2>
+        <p>从加载到播放，从分类到细节控制，星空mv果冻mv蘑菇视频把观看过程中的每个环节都做了收敛处理，让影像本身成为页面的主角。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">画</div>
+          <h3>高清画质输出</h3>
+          <p>星空系列影像多以暗部细节见长，平台在压缩与还原之间保持平衡，保留夜空层次与灯光明暗过渡，避免大面积噪点影响观感。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">速</div>
+          <h3>轻量加载策略</h3>
+          <p>果冻mv栏目主打短篇内容，页面采用预加载与占位骨架结合的方式，点击进入后即可快速起播，减少等待带来的注意力流失。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">分</div>
+          <h3>主题分类清晰</h3>
+          <p>蘑菇视频分类按场景、时长与节奏划分，标签之间互不重叠，观众可以用更少的点击进入感兴趣的内容区域。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">适</div>
+          <h3>多端自适应</h3>
+          <p>无论在手机、平板还是桌面端浏览星空mv果冻mv蘑菇视频，版式都会随屏宽自动重排，图片等比缩放，不出现横向溢出与错位。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">静</div>
+          <h3>克制的界面动效</h3>
+          <p>悬停、切换与展开效果以表达状态为目的，动效时长控制在合理区间，并对系统「减少动态效果」偏好做出响应。</p>
+        </article>
+        <article class="card reveal">
+          <div class="ico" aria-hidden="true">检</div>
+          <h3>内容质量把关</h3>
+          <p>星空mv、果冻mv与蘑菇视频三个栏目都设有内容复核流程，画面完整度、音画同步与描述准确性是日常检查的重点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">Selection</span>
+        <h2 id="worksTitle">星空mv果冻mv蘑菇视频影像精选</h2>
+        <p>按标签筛选你感兴趣的影像主题。每个条目都可以点赞收藏，数字变化会即时反馈在当前页面。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="影像标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="star">星空mv</button>
+        <button class="chip" data-filter="jelly">果冻mv</button>
+        <button class="chip" data-filter="mushroom">蘑菇视频</button>
+        <button class="chip" data-filter="city">城市光影</button>
+      </div>
+      <div class="work-grid" id="workGrid">
+        <article class="work reveal" data-tag="star city">
+          <div class="thumb">
+            <span class="badge">星空mv</span>
+            <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=800&q=80" alt="星空mv栏目中的银河与星轨长镜头影像" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <h3>银河长镜头：静默的夜空</h3>
+            <p>以缓慢推镜记录银河移动，音轨只保留环境底噪，适合在夜间安静观看的星空mv代表作。</p>
+            <div class="work-meta">
+              <span>12:40 · 星空mv</span>
+              <button class="like-btn" data-count="1284">♡ 1284</button>
+            </div>
+          </div>
+        </article>
+        <article class="work reveal" data-tag="jelly">
+          <div class="thumb">
+            <span class="badge">果冻mv</span>
+            <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=800&q=80" alt="果冻mv栏目中的高饱和色彩短篇影像画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <h3>色彩切片：果冻质感实验</h3>
+            <p>高饱和色块与流动质感叠加，果冻mv栏目里节奏最轻快的一支，适合通勤途中快速观看。</p>
+            <div class="work-meta">
+              <span>03:12 · 果冻mv</span>
+              <button class="like-btn" data-count="892">♡ 892</button>
+            </div>
+          </div>
+        </article>
+        <article class="work reveal" data-tag="mushroom">
+          <div class="thumb">
+            <span class="badge">蘑菇视频</span>
+            <img src="https://images.unsplash.com/photo-1504545102780-26774c1bb073?auto=format&fit=crop&w=800&q=80" alt="蘑菇视频栏目中的森林与自然观察记录画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <h3>林间观察：一日自然记录</h3>
+            <p>从清晨薄雾到傍晚斜光，蘑菇视频栏目用固定机位记录一段完整的林间光影变化。</p>
+            <div class="work-meta">
+              <span>08:25 · 蘑菇视频</span>
+              <button class="like-btn" data-count="1540">♡ 1540</button>
+            </div>
+          </div>
+        </article>
+        <article class="work reveal" data-tag="city star">
+          <div class="thumb">
+            <span class="badge">城市光影</span>
+            <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="城市夜景与灯光反射的影像作品画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <h3>城市夜色：灯火与倒影</h3>
+            <p>雨后街道的灯光倒影与远景天际线同框，是星空mv与城市光影标签交叉的一支夜景作品。</p>
+            <div class="work-meta">
+              <span>06:58 · 城市光影</span>
+              <button class="like-btn" data-count="731">♡ 731</button>
+            </div>
+          </div>
+        </article>
+        <article class="work reveal" data-tag="jelly mushroom">
+          <div class="thumb">
+            <span class="badge">果冻mv</span>
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80" alt="果冻mv与蘑菇视频栏目中的节日灯饰与人群画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <h3>灯光游行：节奏与人群</h3>
+            <p>跟随镜头穿过灯饰街道，果冻mv栏目用跃动剪辑呈现夜间人群的移动节奏与情绪起伏。</p>
+            <div class="work-meta">
+              <span>05:04 · 果冻mv</span>
+              <button class="like-btn" data-count="1108">♡ 1108</button>
+            </div>
+          </div>
+        </article>
+        <article class="work reveal" data-tag="star mushroom">
+          <div class="thumb">
+            <span class="badge">星空mv</span>
+            <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=800&q=80" alt="星空mv栏目中的高山与星空气象延时影像画面" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <h3>高山气象：云海与星轨</h3>
+            <p>延时镜头记录云层移动与星轨旋转，蘑菇视频栏目提供自然观察视角，星空mv负责情绪表达。</p>
+            <div class="work-meta">
+              <span>15:20 · 星空mv</span>
+              <button class="like-btn" data-count="2016">♡ 2016</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container two-col">
+      <div>
+        <div class="section-head reveal" style="margin-bottom:22px">
+          <span class="eyebrow">Updates</span>
+          <h2 id="newsTitle">平台动态与影像观察</h2>
+          <p>星空mv果冻mv蘑菇视频在内容组织与播放体验上的持续调整，都会在这里留下时间线。</p>
+        </div>
+        <div class="timeline reveal">
+          <div class="tl-item">
+            <time datetime="2026-11-26">2026.11.26</time>
+            <h3>蘑菇视频分类标签优化</h3>
+            <p>蘑菇视频栏目新增「自然观察」「生活记录」两个二级标签，原有内容已完成迁移，筛选路径平均缩短一次点击。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-11-12">2026.11.12</time>
+            <h3>果冻mv起播速度提升</h3>
+            <p>针对短篇内容，果冻mv栏目调整了资源调度顺序，首帧出现时间在移动网络环境下有明显改善。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-10-30">2026.10.30</time>
+            <h3>星空mv暗部画质专项</h3>
+            <p>星空系列影像完成新一轮编码参数校准，夜空区域的色带与噪点控制得到优化，暗部层次更完整。</p>
+          </div>
+          <div class="tl-item">
+            <time datetime="2026-10-08">2026.10.08</time>
+            <h3>跨端版式统一</h3>
+            <p>星空mv果冻mv蘑菇视频三端版式统一为流式栅格，窄屏下的图文排布一致性提升，阅读与观看切换更自然。</p>
+          </div>
+        </div>
+      </div>
+      <figure class="reveal" style="border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)">
+        <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=900&q=80" alt="星空mv果冻mv蘑菇视频平台影像观察专题的放映场景画面" loading="lazy" width="900" height="640">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于星空mv果冻mv蘑菇视频的常见问答</h2>
+        <p>点击问题即可展开答案。这里集中回答了观众在浏览与观看过程中最常遇到的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">星空mv、果冻mv与蘑菇视频三个栏目有什么区别？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>星空mv侧重夜空、长镜头与安静氛围；果冻mv以短篇、快节奏与高饱和色彩为主；蘑菇视频更偏向自然观察与生活记录。三者共享同一套播放与分类体系，但内容气质各有分工。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看星空mv果冻mv蘑菇视频需要注意什么？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>页面已按移动端优先设计，图片等比缩放，导航自动折叠。竖屏下建议横置设备观看长镜头类影像，能获得更完整的画幅呈现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影像的更新频率是怎样的？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>三个栏目按周更新，星空mv与蘑菇视频以深度内容为主，更新节奏相对平稳；果冻mv栏目更新更频繁，适合日常随手浏览。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到感兴趣的主题？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以使用影像精选区域的标签筛选，也可以直接在导航中进入对应栏目。标签之间支持组合筛选，逐步缩小范围比逐页翻找更高效。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="comment" aria-labelledby="commentTitle">
+    <div class="container">
+      <div class="comment-box reveal">
+        <div class="comment-head">
+          <h3 id="commentTitle">观众留言</h3>
+          <button class="ghost-btn" id="moreBtn" aria-expanded="false" aria-controls="moreComments">展开更多留言</button>
+        </div>
+        <div class="comment-item"><p><b>夜航者</b>星空mv的长镜头很耐看，夜里一个人看很安静，节奏不催人。</p></div>
+        <div class="comment-item"><p><b>橘子汽水</b>果冻mv的短篇很适合通勤，三五分钟刚好，色彩看着有精神。</p></div>
+        <div class="comment-item"><p><b>林间小路</b>蘑菇视频的自然记录我最常看，固定机位慢慢看光影变化，比快剪舒服。</p></div>
+        <div id="moreComments" class="hidden">
+          <div class="comment-item"><p><b>风起时</b>手机上看排版很顺，图片不会撑破屏幕，这点做得好。</p></div>
+          <div class="comment-item"><p><b>北纬三十度</b>希望能多一些城市光影和星空mv交叉的内容，夜景倒影那支我很喜欢。</p></div>
+          <div class="comment-item"><p><b>慢半拍</b>标签筛选好用，按主题找比翻列表省事，点赞之后状态也保留着。</p></div>
+        </div>
+        <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+          <button class="ghost-btn" id="copyBtn">复制本页链接</button>
+          <button class="ghost-btn" id="favBtn" aria-pressed="false">♡ 收藏本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="订阅引导" style="padding-top:0">
+    <div class="container">
+      <div class="cta reveal">
+        <div>
+          <h2>把星空mv果冻mv蘑菇视频加入你的日常观看清单</h2>
+          <p>收藏本页即可在下次快速回到影像精选区域。我们会在内容更新时同步调整分类，让新的星空mv、果冻mv与蘑菇视频内容更容易被找到。</p>
+        </div>
+        <a class="btn btn-primary" href="#works">前往影像精选</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>星空影像</h4>
+        <p>星空mv果冻mv蘑菇视频是一个专注观看体验的轻量影像平台，以主题分类、高清画质与顺畅播放为核心，覆盖夜空长镜头、短篇影像与自然观察记录。</p>
+      </div>
+      <div>
+        <h4>栏目</h4>
+        <ul>
+          <li><a href="#works">星空mv精选</a></li>
+          <li><a href="#works">果冻mv短篇</a></li>
+          <li><a href="#works">蘑菇视频记录</a></li>
+          <li><a href="#works">城市光影</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解平台</h4>
+        <ul>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#features">体验优势</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观众服务</h4>
+        <ul>
+          <li><a href="#comment">观众留言</a></li>
+          <li><a href="#comment">收藏本页</a></li>
+          <li><a href="#works">标签筛选</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星空影像 · 星空mv果冻mv蘑菇视频</span>
+      <span>页面内容为影像栏目介绍与观看体验说明</span>
+    </div>
+  </div>
+</footer>
+
+<button id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var navList=document.getElementById('navList');
+  navToggle.addEventListener('click',function(){
+    var open=navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕':'☰';
+  });
+  navList.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=860){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var works=document.querySelectorAll('.work');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      var visible=0;
+      works.forEach(function(w){
+        var tags=w.getAttribute('data-tag')||'';
+        var ok=(f==='all')||tags.indexOf(f)>-1;
+        w.style.display=ok?'':'none';
+        if(ok)visible++;
+      });
+      showToast('已筛选出 '+visible+' 个影像主题');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(btn.getAttribute('data-count'),10)||0;
+      n=liked?n+1:n-1;
+      btn.setAttribute('data-count',n);
+      btn.textContent=(liked?'♥ ':'♡ ')+n;
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 展开更多留言 */
+  var moreBtn=document.getElementById('moreBtn');
+  var moreComments=document.getElementById('moreComments');
+  moreBtn.addEventListener('click',function(){
+    var hidden=moreComments.classList.toggle('hidden');
+    moreBtn.textContent=hidden?'展开更多留言':'收起留言';
+    moreBtn.setAttribute('aria-expanded',hidden?'false':'true');
+  });
+
+  /* 收藏状态 */
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.getAttribute('aria-pressed')==='true';
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    favBtn.textContent=on?'♡ 收藏本页':'♥ 已收藏';
+    showToast(on?'已取消收藏':'已收藏本页，下次更快找到');
+  });
+
+  /* 复制链接 */
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('链接已复制到剪贴板');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallback();
+      });
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show');}
+    else{topBtn.classList.remove('show');}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 滚动渐显 */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+      });
+    },{threshold:0.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
+  }else{
+    document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"星空mv果冻mv蘑菇视频",
+      "url":"https://example.com/",
+      "description":"星空mv果冻mv蘑菇视频是面向影像爱好者的轻量视频内容平台，以高清画质、顺畅播放与主题分类为核心。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "name":"星空影像",
+      "url":"https://example.com/",
+      "description":"星空mv果冻mv蘑菇视频的运营主体，专注影像观看体验与内容分类优化。",
+      "foundingDate":"2021-06-01"
+    }
+  ]
+}
+</script>
+</body>
+</html>
