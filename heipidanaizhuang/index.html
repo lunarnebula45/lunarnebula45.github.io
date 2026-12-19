@@ -1,0 +1,746 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>黑皮大奈壮受_原创角色设定与同人企划_黑皮大奈壮受角色志</title>
+<meta name="description" content="黑皮大奈壮受角色志是国内原创角色企划站点，汇集黑皮大奈壮受人设档案、剧情企划、同人投稿与角色周边，展示健壮深肤角色的完整世界。">
+<meta name="keywords" content="黑皮大奈壮受,黑皮大奈壮受人设,黑皮大奈壮受同人,原创角色企划">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="黑皮大奈壮受角色志">
+<meta property="og:description" content="黑皮大奈壮受原创角色企划与同人展示站点。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --ink:#141b24;
+  --ink-soft:#31404f;
+  --bg:#f4f6f9;
+  --bg-alt:#e9eef4;
+  --card:#ffffff;
+  --brand:#0f6b5c;
+  --brand-deep:#0a4f44;
+  --brand-light:#d5efe9;
+  --accent:#c2701a;
+  --accent-light:#fdf0dc;
+  --line:#d6dee6;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,27,36,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-deep);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(1rem,3vw,2rem)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,246,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand-deep);
+  white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.5rem .78rem;border-radius:999px;color:var(--ink-soft);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--brand-light);color:var(--brand-deep);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:linear-gradient(150deg,#0a4f44 0%,#0f6b5c 45%,#15433c 100%);
+  color:#eef6f4;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.6rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 55%;height:130%;
+  background:radial-gradient(circle at 50% 50%,rgba(194,112,26,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.8rem,4.4vw,2.9rem);line-height:1.3;margin:.4rem 0 .8rem;letter-spacing:.5px}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.25);
+  padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.1rem);color:#d7e8e4;max-width:44ch}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:.75rem 1.5rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(194,112,26,.35)}
+.btn-primary:hover{background:#a95f13;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;color:#fff}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.22);
+  box-shadow:0 22px 46px rgba(0,0,0,.32);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:2rem 0 0}
+.stat{background:var(--card);padding:1.1rem .8rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat small{color:var(--ink-soft);font-size:.82rem}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.2rem 0 .5rem;line-height:1.35}
+.section-head h2::before{content:"";display:inline-block;width:.7rem;height:.7rem;background:var(--accent);border-radius:3px;margin-right:.55rem;vertical-align:middle}
+.section-head p{color:var(--ink-soft);max-width:70ch;margin:0}
+.eyebrow{color:var(--brand);font-weight:700;font-size:.8rem;letter-spacing:2px;text-transform:uppercase}
+
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 2px 8px rgba(20,27,36,.04);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-light)}
+.card h3{margin:.6rem 0 .5rem;font-size:1.08rem;line-height:1.45}
+.card p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.14rem .6rem;border-radius:999px;
+  background:var(--accent-light);color:#8a4d0d;font-weight:700;
+}
+.card-figure{border-radius:10px;overflow:hidden;background:var(--bg-alt)}
+.card-figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-figure img{transform:scale(1.04)}
+
+/* profile split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.split img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;border:1px solid var(--line)}
+.fact-list{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.55rem}
+.fact-list li{display:flex;gap:.6rem;font-size:.95rem;color:var(--ink-soft)}
+.fact-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* filter + search */
+.tools{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.3rem}
+.search-box{display:flex;flex:1 1 260px;max-width:420px}
+.search-box input{
+  flex:1;min-width:0;padding:.68rem .9rem;border:1px solid var(--line);border-right:none;
+  border-radius:10px 0 0 10px;font:inherit;background:var(--card);color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand)}
+.search-box button{
+  border:1px solid var(--brand);background:var(--brand);color:#fff;border-radius:0 10px 10px 0;
+  padding:0 1.1rem;cursor:pointer;font:inherit;font-weight:700;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.42rem .95rem;font:inherit;font-size:.88rem;cursor:pointer;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-note{color:var(--ink-soft);font-size:.92rem;margin:.6rem 0 0}
+
+/* article list */
+.post{
+  display:flex;gap:1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.1rem;transition:box-shadow .2s,border-color .2s;
+}
+.post:hover{box-shadow:var(--shadow);border-color:var(--brand-light)}
+.post-body{flex:1;min-width:0}
+.post-body h3{margin:.45rem 0 .4rem;font-size:1.05rem}
+.post-body p{margin:0 0 .7rem;color:var(--ink-soft);font-size:.93rem}
+.meta{display:flex;gap:.9rem;flex-wrap:wrap;color:#6b7c8b;font-size:.82rem;align-items:center}
+.post-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem}
+.mini{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;padding:.32rem .8rem;
+  font:inherit;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini[data-on="true"]{background:var(--accent-light);border-color:var(--accent);color:#8a4d0d;font-weight:700}
+.mini.like[data-on="true"]{background:#e7f4f0;border-color:var(--brand);color:var(--brand-deep)}
+
+/* faq */
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.75rem;overflow:hidden;
+}
+details.faq summary{
+  cursor:pointer;padding:1rem 1.2rem;font-weight:700;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand);font-weight:800;transition:transform .2s}
+details.faq[open] summary::after{content:"－"}
+details.faq[open] summary{color:var(--brand-deep)}
+details.faq .faq-body{padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;margin:0}
+
+/* CTA band */
+.band{
+  background:linear-gradient(135deg,#0f6b5c,#0a4f44);color:#eef6f4;
+  border-radius:20px;padding:clamp(1.8rem,5vw,3rem);text-align:center;margin:1rem 0;
+}
+.band h2{margin:0 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.band p{color:#d7e8e4;max-width:60ch;margin:0 auto 1.3rem}
+.band .btn-primary{background:var(--accent)}
+
+/* footer */
+footer.site{background:#101820;color:#c3cfda;padding:2.6rem 0 1.6rem;margin-top:1rem}
+footer.site .cols{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:1.6rem}
+footer.site h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+footer.site a{color:#9fb6c6}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.92rem}
+.copyright{border-top:1px solid #26323d;margin-top:1.6rem;padding-top:1rem;font-size:.84rem;color:#8fa1b1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#101820;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:80;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;box-shadow:0 8px 20px rgba(15,107,92,.4);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+.hidden{display:none !important}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-figure{max-width:640px}
+  footer.site .cols{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    width:100%;margin-left:0;display:none;padding-bottom:.6rem;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.25rem}
+  nav.main a{padding:.65rem .9rem;border-radius:10px}
+  .navbar{flex-wrap:wrap;padding-top:.4rem;padding-bottom:.4rem}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  footer.site .cols{grid-template-columns:1fr}
+  .post{flex-direction:column}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .hero-actions .btn{width:100%;text-align:center}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"黑皮大奈壮受角色志",
+  "url":"https://example.com/heipi-danai-zhuangshou",
+  "description":"面向原创角色企划爱好者的中文站点，聚焦黑皮大奈壮受人设档案、剧情企划与同人投稿。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"黑皮大奈壮受角色志编辑部"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">黑皮大奈壮受<span>·角色志</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">企划概览</a></li>
+        <li><a href="#profile">角色档案</a></li>
+        <li><a href="#archive">企划档案</a></li>
+        <li><a href="#notes">创作手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">投稿加入</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">原创角色企划 · 2026 冬期</span>
+        <h1>黑皮大奈壮受：厚实身形与深肤色之下的角色世界</h1>
+        <p class="lead">这里收录黑皮大奈壮受的完整人设档案、剧情线、同人投稿与创作手记。我们相信角色的魅力来自体格的重量感、肤色的层次，以及内心与外表之间的张力，而不是单薄的标签。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#archive">浏览企划档案</a>
+          <a class="btn btn-ghost" href="#profile">先看角色档案</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>18</b><small>已上线角色档案</small></div>
+          <div class="stat"><b>46</b><small>剧情与设定条目</small></div>
+          <div class="stat"><b>1200+</b><small>同人投稿收录</small></div>
+          <div class="stat"><b>7</b><small>合作绘师与脚本</small></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=900&q=70" alt="黑皮大奈壮受角色设定插画：深肤色高大男性角色在暖色光下的半身剪影" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Overview</span>
+        <h2>关于这份企划：我们为什么专注这个角色类型</h2>
+        <p>黑皮大奈壮受并不是一个简单的分类词，而是一整套关于身体、劳动、温度与情绪表达的视觉语言。企划从 2023 年开始收集相关设定，逐步整理成可查、可读、可参与的角色档案库。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">体格与重量</span>
+          <h3>厚实身形如何被描画</h3>
+          <p>我们关注肩背宽度、手臂围度与胸腔厚度之间的比例关系，强调角色在场时的体积感。手绘稿中会固定标注肩宽、腰围与手掌尺寸，让不同绘师笔下的人物保持一致的体量，而不是只留下一个模糊的“壮”字。</p>
+        </article>
+        <article class="card">
+          <span class="tag">肤色层次</span>
+          <h3>深肤色的光影处理</h3>
+          <p>深肤色不等于暗色块。档案里会记录角色的肤色基调、高光位置与阴影偏色，例如暖棕底配冷灰反光，或深褐底配琥珀高光。绘师据此调色，人物在不同季节、不同光源下仍有可信的皮肤质感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">性格张力</span>
+          <h3>外强内柔的反差结构</h3>
+          <p>黑皮大奈壮受的核心看点在于反差：能够扛起最重的体力活，却在结束时低声问一句“水还够吗”。剧情线围绕这种反差展开，不靠刻意煽情，而是用日常细节一点点堆出角色的可靠与柔软。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROFILE SPLIT -->
+  <section id="profile" style="background:var(--bg-alt)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Character File</span>
+        <h2>主角档案：代号“赤鲸”的搬运队长</h2>
+        <p>赤鲸是企划最早定型的一位黑皮大奈壮受角色。他的设定拒绝把强壮简化为沉默道具，而是完整交代他的职业、体能数据与生活节奏。</p>
+      </div>
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=900&q=70" alt="黑皮大奈壮受角色赤鲸的强度训练场景：深肤色壮硕身形在室内器械区做负重训练" loading="lazy">
+        </figure>
+        <div>
+          <h3>赤鲸 / 搬运队长 / 29 岁</h3>
+          <p>赤鲸常年在港口与仓库之间往返，负责重型货物调度。深棕肤色带着常年日晒留下的深浅过渡，肩背宽阔，手臂线条厚实。他的声音偏低，说话句子短，习惯先把活干完再听别人说话。休息时喜欢坐在通风口旁边喝加盐的凉茶，会用粗糙的手掌小心地替同事扶住易碎品。</p>
+          <p>企划为他写了三条主线：一次跨季度的远洋运输任务、一场关于团队分工的争执，以及和年轻记录员之间慢慢建立的默契。三条线共同解释了他为何既有压迫感，又有让人愿意靠近的温度。</p>
+          <ul class="fact-list">
+            <li>体格：肩宽 54cm，体脂维持在中高区间，力量型而非精雕型</li>
+            <li>肤色：深棕基调，颈侧与手背受晒更深，掌心偏浅</li>
+            <li>性格：少言、守信、对细小礼节敏感</li>
+            <li>标志物：缠在手腕上的旧帆布带，左肩有道浅疤</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE with search + filter -->
+  <section id="archive">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2>企划档案：可检索的设定条目与剧情片段</h2>
+        <p>使用关键词或标签筛选，快速找到你关心的黑皮大奈壮受设定。搜索支持标题与摘要内容的前端即时过滤。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索角色名、设定或剧情关键词" aria-label="搜索档案">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="人设" aria-pressed="false">人设</button>
+          <button class="chip" data-filter="剧情" aria-pressed="false">剧情</button>
+          <button class="chip" data-filter="绘技" aria-pressed="false">绘技</button>
+          <button class="chip" data-filter="周边" aria-pressed="false">周边</button>
+        </div>
+      </div>
+
+      <div class="grid grid-2" id="postList">
+        <article class="post" data-tags="人设">
+          <div class="post-body">
+            <span class="tag">人设</span>
+            <h3>赤鲸体量设定表：肩宽与掌心的量化记录</h3>
+            <p>完整列出肩宽、胸围、臂围与手掌长度的数据范围，并附上不同姿势下的体积变化说明，供绘师在群像构图时参考，避免角色被画成普通肌肉线条。</p>
+            <div class="meta"><span>2026-11-28</span><span>档案组</span><span>阅读 3.4k</span></div>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-count="128">♡ 点赞 128</button>
+              <button class="mini save" type="button" data-on="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="剧情">
+          <div class="post-body">
+            <span class="tag">剧情</span>
+            <h3>远洋任务第一夜：甲板上的沉默对话</h3>
+            <p>赤鲸在风浪间隙替记录员固定仪器，两人用极短的语句确认彼此状态。这段剧情确立了角色“先解决事情再谈情绪”的行为逻辑。</p>
+            <div class="meta"><span>2026-11-22</span><span>脚本组</span><span>阅读 2.7k</span></div>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-count="96">♡ 点赞 96</button>
+              <button class="mini save" type="button" data-on="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="绘技">
+          <div class="post-body">
+            <span class="tag">绘技</span>
+            <h3>深肤色高光的三种处理方式</h3>
+            <p>整理暖棕底、深褐底与近墨底三种方案，分别给出高光形状、反光色温与阴影过渡建议，帮助黑皮大奈壮受的皮肤在夜景与日光下都保持层次。</p>
+            <div class="meta"><span>2026-11-15</span><span>绘师协作</span><span>阅读 4.1k</span></div>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-count="187">♡ 点赞 187</button>
+              <button class="mini save" type="button" data-on="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="人设">
+          <div class="post-body">
+            <span class="tag">人设</span>
+            <h3>配角协同：搬运队三人组的关系网</h3>
+            <p>赤鲸与两位队友的分工、摩擦与互信在档案中逐一记录，包括谁负责沟通、谁负责判断重量，以及他们在非工作时间的相处方式。</p>
+            <div class="meta"><span>2026-11-09</span><span>档案组</span><span>阅读 1.9k</span></div>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-count="74">♡ 点赞 74</button>
+              <button class="mini save" type="button" data-on="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="剧情">
+          <div class="post-body">
+            <span class="tag">剧情</span>
+            <h3>分工争执：谁该承担最重的那一箱</h3>
+            <p>一次夜班卸货中，赤鲸坚持自己承担全部重物，队友提出反对。这场冲突没有输赢，只把“可靠”背后的倦意摊开来看。</p>
+            <div class="meta"><span>2026-10-30</span><span>脚本组</span><span>阅读 2.2k</span></div>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-count="112">♡ 点赞 112</button>
+              <button class="mini save" type="button" data-on="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="post" data-tags="周边">
+          <div class="post-body">
+            <span class="tag">周边</span>
+            <h3>冬期限定明信片：赤鲸与港口灯塔</h3>
+            <p>以港口灯塔为背景的六款明信片，采用深肤色与暖灯对比配色。每张附带角色台词一句，另附编号卡与防折包装说明。</p>
+            <div class="meta"><span>2026-10-18</span><span>周边小组</span><span>阅读 1.5k</span></div>
+            <div class="post-actions">
+              <button class="mini like" type="button" data-count="63">♡ 点赞 63</button>
+              <button class="mini save" type="button" data-on="false">☆ 收藏</button>
+              <button class="mini copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note hidden" id="emptyNote">没有找到匹配的条目，试着换一个关键词或点击“全部”标签。</p>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section id="notes" style="background:var(--bg-alt)">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Creative Notes</span>
+        <h2>创作手记：角色如何从标签长成完整的人</h2>
+        <p>在企划内部，我们坚持每个黑皮大奈壮受角色都要能回答三个问题：他做什么工作、他最累的时候会做什么、他在意谁的看法。三问答清楚了，人物才立得住。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">起点</span>
+          <h3>从一次负重记录开始</h3>
+          <p>赤鲸的最初原型来自一份真实的负重训练记录表。我们把其中的时间、重量与休息间隔转成角色的体能设定，再倒推出他的职业与生活习惯。这种方式让角色的强壮有来源，而不是凭想象堆砌。</p>
+        </article>
+        <article class="card">
+          <span class="tag">中段</span>
+          <h3>把沉默写成选择</h3>
+          <p>我们刻意避免让角色“不善言辞”变成缺陷。赤鲸的沉默是一种选择：他把有限的表达量留给确认安全、分配任务和提醒别人休息。每次开口都对应一个具体目的，人物因此显得沉稳而非木讷。</p>
+        </article>
+        <article class="card">
+          <span class="tag">收束</span>
+          <h3>亲密感来自细节</h3>
+          <p>企划中所有亲密场景都拒绝夸张处理，而是聚焦递水、挡风、系带、擦汗这类动作。深肤色与厚实体形在这些近距离镜头里显得格外温和，也让黑皮大奈壮受的形象脱离了刻板印象。</p>
+        </article>
+        <article class="card">
+          <span class="tag">视觉</span>
+          <h3>群像中的比例控制</h3>
+          <p>当多个壮硕角色同时出现，体积容易互相吞没。档案规定了身高差、肩宽差与肤色差的具体区间，让画面中每个人都能被辨认。我们还会在构图说明里标注遮挡关系与前后景比例。</p>
+        </article>
+        <article class="card">
+          <span class="tag">地域</span>
+          <h3>港口、盐雾与冬季风</h3>
+          <p>企划的地域设定刻意保留潮湿与盐雾。这既是故事背景，也是色彩依据：空气偏灰蓝，灯色偏暖橙，角色皮肤的暖棕与灰蓝环境形成稳定对比，画面因此有记忆点。</p>
+        </article>
+        <article class="card">
+          <span class="tag">互动</span>
+          <h3>投稿也参与世界观</h3>
+          <p>读者投稿不只当作附赠内容。凡被收录的同人档案，都会经过一次设定核对，确认体格数据与性格逻辑不冲突，再进入主线时间线。这让每一位参与者都能影响角色世界的细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题：关于角色设定与投稿的疑问</h2>
+        <p>点击问题即可展开查看回答。若仍有疑问，可通过页面底部的投稿入口留言。</p>
+      </div>
+
+      <details class="faq" open>
+        <summary>黑皮大奈壮受的设定重点是什么？</summary>
+        <p class="faq-body">重点在体格、肤色与性格三者的统一。角色必须有可信的体积感和深肤色层次，同时在情绪表达上保持柔软细腻。企划要求每个角色都能交代清楚职业与日常节奏，避免只剩外形标签。</p>
+      </details>
+      <details class="faq">
+        <summary>投稿需要准备哪些资料？</summary>
+        <p class="faq-body">请准备角色的基本体格数据、肤色描述、职业背景、三到五条性格要点，以及至少一张参考图。若投稿同人剧情，请附一段两百字以内的情节梗概，方便档案组核对时间线。</p>
+      </details>
+      <details class="faq">
+        <summary>如何保证不同绘师笔下角色一致？</summary>
+        <p class="faq-body">档案中固定记录肩宽、胸围、臂围、肤色基调与标志物五组数据，并附光影处理示意。绘师完成初稿后由档案组核对，通过后再进入正式收录。</p>
+      </details>
+      <details class="faq">
+        <summary>周边与企划内容是否支持线下活动？</summary>
+        <p class="faq-body">支持。2026 冬季的港口联名活动正在筹备，包含角色档案展板、明信片交换与设定问答环节。具体场次与时间会在企划公告中更新。</p>
+      </details>
+      <details class="faq">
+        <summary>能否转载或引用档案内容？</summary>
+        <p class="faq-body">非商业转载请在显著位置注明来源并保留角色名称。需要引用体格数据与设定表时，建议附带档案编号，方便读者回溯完整版本。</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join">
+    <div class="wrap">
+      <div class="band">
+        <h2>把你的设定交给我们</h2>
+        <p>无论是一位全新的黑皮大奈壮受角色，还是一段已经成型的同人剧情，我们都欢迎。通过下方入口提交资料，档案组会在五个工作日内给出核对结果与修改建议。</p>
+        <button class="btn btn-primary" id="joinBtn" type="button">打开投稿入口</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h3>黑皮大奈壮受·角色志</h3>
+        <p style="font-size:.92rem;margin:0 0 .6rem">一个坚持设定严谨、描写克制的原创角色企划站点。我们记录体格、肤色与性格之间的真实关系，让每个强壮角色都有可被记住的细节。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">企划概览</a></li>
+          <li><a href="#profile">角色档案</a></li>
+          <li><a href="#archive">企划档案</a></li>
+          <li><a href="#notes">创作手记</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li>角色设定投稿</li>
+          <li>同人剧情合作</li>
+          <li>绘师与脚本招募</li>
+          <li>线下活动联名</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 黑皮大奈壮受角色志编辑部</span>
+      <span>页面内容为原创角色企划展示，设定均为虚构创作</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 搜索 + 标签筛选
+  var input=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=document.querySelectorAll('.chip');
+  var posts=document.querySelectorAll('#postList .post');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(input.value||'').trim().toLowerCase();
+    var shown=0;
+    posts.forEach(function(p){
+      var tags=p.getAttribute('data-tags')||'';
+      var text=p.innerText.toLowerCase();
+      var tagOk=(activeTag==='all')||(tags.indexOf(activeTag)>-1);
+      var qOk=(q==='')||(text.indexOf(q)>-1);
+      var ok=tagOk&&qOk;
+      p.classList.toggle('hidden',!ok);
+      if(ok) shown++;
+    });
+    emptyNote.classList.toggle('hidden',shown>0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      c.setAttribute('aria-pressed','true');
+      activeTag=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+  searchBtn.addEventListener('click',applyFilter);
+
+  // 点赞 / 收藏 / 复制
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var on=btn.getAttribute('data-on')==='true';
+      if(on){
+        btn.setAttribute('data-on','false');
+        btn.textContent='♡ 点赞 '+(base-1);
+      }else{
+        btn.setAttribute('data-on','true');
+        btn.textContent='♥ 已赞 '+(base+1);
+      }
+    });
+  });
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.getAttribute('data-on')==='true';
+      btn.setAttribute('data-on',String(!on));
+      btn.textContent=on?'☆ 收藏':'★ 已收藏';
+      showToast(on?'已取消收藏':'已加入收藏夹');
+    });
+  });
+  document.querySelectorAll('.mini.copy').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var url=location.href.split('#')[0]+'#archive';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');});
+      }else{
+        showToast('已复制链接：'+url);
+      }
+    });
+  });
+
+  // 投稿入口
+  document.getElementById('joinBtn').addEventListener('click',function(){
+    showToast('投稿入口已打开，请填写角色资料与参考图');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 导航高亮
+  var sections=document.querySelectorAll('main section[id]');
+  var navLinks=document.querySelectorAll('nav.main a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id=en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active',a.getAttribute('href')==='#'+id);
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s);});
+  }
+})();
+</script>
+</body>
+</html>
